@@ -1,56 +1,103 @@
 Codes for the Representation of Names of Languages
 Codes arranged alphabetically by alpha-3/ISO 639-2 Code
 Note: ISO 639-2 is the alpha-3 code in Codes for the representation of names of languages-- Part 2. There are 21 languages that have alternative codes for bibliographic or terminology purposes. In those cases, each is listed separately and they are designated as "B" (bibliographic) or "T" (terminology). In all other cases there is only one ISO 639-2 code. Multiple codes assigned to the same language are to be considered synonyms. ISO 639-1 is the alpha-2 code.
-ISO 639-2 Code	ISO 639-1 Code	English name of Language	French name of Language	German name of Language
+ISO 639-2 Code	ISO 639-1 Code	English name of Language	French name of Language	German name of Language:
+
 aar	aa	Afar	afar	Danakil-Sprache
+
 abk	ab	Abkhazian	abkhaze	Abchasisch
+
 ace	 	Achinese	aceh	Aceh-Sprache
+
 ach	 	Acoli	acoli	Acholi-Sprache
+
 ada	 	Adangme	adangme	Adangme-Sprache
+
 ady	 	Adyghe; Adygei	adyghé	Adygisch
+
 afa	 	Afro-Asiatic languages	afro-asiatiques, langues	Hamitosemitische Sprachen (Andere)
+
 afh	 	Afrihili	afrihili	Afrihili
+
 afr	af	Afrikaans	afrikaans	Afrikaans
+
 ain	 	Ainu	aïnou	Ainu-Sprache
+
 aka	ak	Akan	akan	Akan-Sprache
+
 akk	 	Akkadian	akkadien	Akkadisch
+
 alb (B)
 sqi (T)	sq	Albanian	albanais	Albanisch
+
 ale	 	Aleut	aléoute	Aleutisch
+
 alg	 	Algonquian languages	algonquines, langues	Algonkin-Sprachen (Andere)
+
 alt	 	Southern Altai	altai du Sud	Altaisch
+
 amh	am	Amharic	amharique	Amharisch
+
 ang	 	English, Old (ca.450-1100)	anglo-saxon (ca.450-1100)	Altenglisch
+
 anp	 	Angika	angika	Anga-Sprache
+
 apa	 	Apache languages	apaches, langues	Apachen-Sprachen
+
 ara	ar	Arabic	arabe	Arabisch
+
 arc	 	Official Aramaic (700-300 BCE); Imperial Aramaic (700-300 BCE)	araméen d'empire (700-300 BCE)	Aramäisch
+
 arg	an	Aragonese	aragonais	Aragonesisch
+
 arm (B)
 hye (T)	hy	Armenian	arménien	Armenisch
+
 arn	 	Mapudungun; Mapuche	mapudungun; mapuche; mapuce	Arauka-Sprachen
+
 arp	 	Arapaho	arapaho	Arapaho-Sprache
+
 art	 	Artificial languages	artificielles, langues	Kunstsprachen (Andere)
+
 arw	 	Arawak	arawak	Arawak-Sprachen
+
 asm	as	Assamese	assamais	Assamesisch
+
 ast	 	Asturian; Bable; Leonese; Asturleonese	asturien; bable; léonais; asturoléonais	Asturisch
+
 ath	 	Athapascan languages	athapascanes, langues	Athapaskische Sprachen (Andere)
+
 aus	 	Australian languages	australiennes, langues	Australische Sprachen
+
 ava	av	Avaric	avar	Awarisch
+
 ave	ae	Avestan	avestique	Avestisch
+
 awa	 	Awadhi	awadhi	Awadhi
+
 aym	ay	Aymara	aymara	Aymará-Sprache
+
 aze	az	Azerbaijani	azéri	Aserbeidschanisch
+
 bad	 	Banda languages	banda, langues	Banda-Sprachen (Ubangi-Sprachen)
+
 bai	 	Bamileke languages	bamiléké, langues	Bamileke-Sprachen
+
 bak	ba	Bashkir	bachkir	Baschkirisch
+
 bal	 	Baluchi	baloutchi	Belutschisch
+
 bam	bm	Bambara	bambara	Bambara-Sprache
+
 ban	 	Balinese	balinais	Balinesisch
+
 baq (B)
 eus (T)	eu	Basque	basque	Baskisch
+
 bas	 	Basa	basa	Basaa-Sprache
+
 bat	 	Baltic languages	baltes, langues	Baltische Sprachen (Andere)
+
 bej	 	Beja; Bedawiyet	bedja	Bedauye
 bel	be	Belarusian	biélorusse	Weißrussisch
 bem	 	Bemba	bemba	Bemba-Sprache
